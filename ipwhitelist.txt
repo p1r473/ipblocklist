@@ -190,6 +190,7 @@ fe80::/10           # IPv6 link-local
 37.1.215.156/32     #Sysracks.ca
 169.150.219.0/24    #TradingView via Bunny.net CDN
 51.195.68.162/31    #WinRAR / RARLAB
+138.199.57.100/32   #WinSCP downloads / CDN77
 64.69.24.0/23       #Workday / Medavie careers
 209.177.160.0/20    #Workday / YPO careers
 98.91.9.204/32      #xSuit Find My Size / Bold Metrics API
