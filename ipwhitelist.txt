@@ -187,6 +187,8 @@ fe80::/10           # IPv6 link-local
 159.223.168.3       #risinglink.com
 198.252.206.0/24    #Stack Exchange / Ask Ubuntu
 162.254.192.0/24    #Steam / Valve
+198.137.150.0/24    #Stripe checkout / API
+198.202.176.0/24    #Stripe checkout / API
 37.1.215.156/32     #Sysracks.ca
 169.150.219.0/24    #TradingView via Bunny.net CDN
 51.195.68.162/31    #WinRAR / RARLAB
