@@ -170,6 +170,7 @@ fe80::/10           # IPv6 link-local
 
 #Others
 17.253.0.0/16       #Apple aaplimg.com
+218.102.222.165/32  #ASC.hk adlist
 209.217.72.123/32   #Binary Fortress / ClipboardFusion
 192.254.185.194/32  #caninecountrykennels.org
 160.79.104.10/32    #Claude (Anthropic)
