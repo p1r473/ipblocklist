@@ -173,7 +173,9 @@ fe80::/10           # IPv6 link-local
 218.102.222.165/32  #ASC.hk adlist
 209.217.72.123/32   #Binary Fortress / ClipboardFusion
 192.254.185.194/32  #caninecountrykennels.org
+146.143.70.89/32    #Chase Paymentech / Sephora
 146.143.134.89/32   #Chase Paymentech / Sephora
+146.143.198.89/32   #Chase Paymentech / Sephora
 160.79.104.10/32    #Claude (Anthropic)
 85.17.60.100/32     #dehakkelaar.nl adlists
 162.125.0.0/16      #Dropbox
